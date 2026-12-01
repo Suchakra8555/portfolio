@@ -19,8 +19,8 @@ export function AboutSection() {
           <h1 className={styles.name}>{basics.name}</h1>
           <p className={styles.role}>{basics.title}</p>
           <p className={styles.claim}>
-            I build production voice AI, from SIP trunking through STT, agentic LLM orchestration
-            and TTS, and brought end-to-end conversation latency down to roughly 1.15 seconds.
+            I lead One08labs, a self-hosted voice AI platform on LiveKit with roughly 900 ms
+            end-to-end latency, and build LLMOps infrastructure for LLM inference and fine-tuning.
           </p>
           <div className={styles.actions}>
             <a className={styles.primary} href="#resume">
